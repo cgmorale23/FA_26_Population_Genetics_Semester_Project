@@ -675,3 +675,11 @@ The full-depth duplicate-removed BAMs are present on Quartz storage. Transfer to
 
 ### Date: 11/26/2026 — Public elephant dedup-BAM file uploaded to Slate!
 /N/project/ZambianElephants/public_roh/full_depth/deduplicated/pecnerova/
+
+### Date: 12/03/2026 — LoxAfr4 reference uploaded
+
+Copied the LoxAfr4 reference FASTA and FASTA index to the shared Slate project space so the collaborator can run ANGSD analyses without accessing Quartz scratch storage.
+
+- Files: `LoxAfr4.fa`, `LoxAfr4.fa.fai`
+- Slate location: `/N/project/ZambianElephants/reference/LoxAfr4/`
+- Transfer verification: SHA-256 checksums passed for both files.
