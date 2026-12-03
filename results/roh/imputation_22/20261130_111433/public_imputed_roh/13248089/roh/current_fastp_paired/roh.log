@@ -1,0 +1,51 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --chr-set 27
+  --double-id
+  --homozyg
+  --homozyg-density 50
+  --homozyg-gap 1000
+  --homozyg-kb 1000
+  --homozyg-snp 100
+  --homozyg-window-het 3
+  --homozyg-window-missing 20
+  --homozyg-window-snp 50
+  --homozyg-window-threshold 0.05
+  --memory 24000
+  --out /N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh
+  --tfile /N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/work/current_fastp_paired
+
+Hostname: c85.quartz.uits.iu.edu
+Working directory: /geode3/home/u110/xta1/Quartz
+Start time: Wed Dec  2 12:04:30 2026
+
+Random number seed: 1796231070
+515800 MB RAM detected; reserving 24000 MB for main workspace.
+Processing .tped file.
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh-temporary.bed
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh-temporary.bim
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh-temporary.fam
+written.
+16180770 variants loaded from .bim file.
+14 samples (0 males, 0 females, 14 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh.nosex
+.
+Using 1 thread.
+Before main variant filters, 14 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+16180770 variants and 14 samples pass filters and QC.
+Note: No phenotypes present.
+--homozyg: Scan complete, found 394 ROH.
+Results saved to
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh.hom
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh.hom.indiv
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/public_imputed_roh/13248089/roh/current_fastp_paired/roh.hom.summary
+.
+
+End time: Wed Dec  2 12:04:47 2026

@@ -1,0 +1,6 @@
+branch	read_type	n_samples	individuals_with_ROH	mean_ROH_segments	mean_total_ROH_kb	mean_FROH_pct	median_FROH_pct
+adapterremoval	paired	14	10	17.7143	22999.507	0.863447	0.439740
+adapterremoval	collapsed	14	5	3.8571	4566.226	0.171425	0.000000
+current_fastp	paired	14	8	9.5000	12652.145	0.474986	0.081470
+fastp_merge	merged	14	7	3.0000	3527.553	0.132431	0.018878
+fastp_merge	paired	14	10	17.8571	23012.964	0.863952	0.620584

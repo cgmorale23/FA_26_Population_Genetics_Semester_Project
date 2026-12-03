@@ -1,0 +1,13 @@
+Beagle version 3.3.2 (31 Oct 2011)
+Enter "java -jar beagle.jar" for summary of command line arguments.
+Start time: 09:51 AM EST on 01 Dec 2026
+
+Command line: java -Xmx36409m -jar beagle.jar
+  like=/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/angsd/adapterremoval_paired/chr11/calls.beagle.gz
+  out=/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/beagle/adapterremoval_paired/chr11/imputed
+
+number of markers    =  560921
+number of haplotypes =      44 (calls.beagle.gz)
+
+Running time for phasing: 4 minutes 58 seconds
+Beagle version 3.3.2 (31 Oct 2011) finished

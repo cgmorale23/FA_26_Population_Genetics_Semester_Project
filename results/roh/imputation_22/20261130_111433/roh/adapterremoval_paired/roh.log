@@ -1,0 +1,52 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --allow-extra-chr
+  --chr-set 27
+  --double-id
+  --homozyg
+  --homozyg-density 50
+  --homozyg-gap 1000
+  --homozyg-kb 1000
+  --homozyg-snp 100
+  --homozyg-window-het 3
+  --homozyg-window-missing 20
+  --homozyg-window-snp 50
+  --homozyg-window-threshold 0.05
+  --memory 24000
+  --out /N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh
+  --tfile /N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/work/adapterremoval_paired
+
+Hostname: c88.quartz.uits.iu.edu
+Working directory: /geode3/home/u110/xta1/Quartz
+Start time: Wed Dec  2 01:12:38 2026
+
+Random number seed: 1796191958
+515800 MB RAM detected; reserving 24000 MB for main workspace.
+Processing .tped file.
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh-temporary.bed
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh-temporary.bim
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh-temporary.fam
+written.
+11923173 variants loaded from .bim file.
+8 samples (0 males, 0 females, 8 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh.nosex
+.
+Using 1 thread.
+Before main variant filters, 8 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is exactly 1.
+11923173 variants and 8 samples pass filters and QC.
+Note: No phenotypes present.
+--homozyg: Scan complete, found 585 ROH.
+Results saved to
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh.hom
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh.hom.indiv
++
+/N/scratch/xta1/ZambiaElephants/qc/roh/imputation_22/20261130_111433/roh/adapterremoval_paired/roh.hom.summary
+.
+
+End time: Wed Dec  2 01:12:49 2026
