@@ -689,3 +689,10 @@ Copied the LoxAfr4 reference FASTA and FASTA index to the shared Slate project s
 
 - Slate location: `/N/project/ZambianElephants/roh/joint_bams/20261130_111433`
 - Transfer verification: SHA-256 checksums passed for both files.
+
+### Date: 12/04/2026 — Downsampled BAM files uploaded to slate
+
+I randomly picked 5 samples each from a representative region as a control by downsampling the public sample to match the sequencing depth of the Zambian elephant samples.
+
+- Slate location: /N/project/ZambianElephants/roh/joint_bams/20261130_111433/downsampled/five_samples_retry_20261203_225902
+- Transfer verification: SHA-256 checksums passed for both files.
