@@ -1,0 +1,11 @@
+branch	sample	full_depth_mean_x	target_depth_x	read_fraction	actual_mean_depth_x	bam
+adapterremoval	DS1506	58.828583	9.250000	0.157236	9.250536	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/adapterremoval/DS1506/DS1506.joint.downsampled.bam
+adapterremoval	KR0027	56.800900	9.250000	0.162850	9.248536	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/adapterremoval/KR0027/KR0027.joint.downsampled.bam
+adapterremoval	LO3503	49.364940	9.250000	0.187380	9.249149	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/adapterremoval/LO3503/LO3503.joint.downsampled.bam
+adapterremoval	NA5205	9.983102	9.250000	0.926566	9.250081	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/adapterremoval/NA5205/NA5205.joint.downsampled.bam
+adapterremoval	QE0870	10.126476	9.250000	0.913447	9.249928	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/adapterremoval/QE0870/QE0870.joint.downsampled.bam
+fastp_merge	DS1506	59.002295	9.250000	0.156774	9.250128	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/fastp_merge/DS1506/DS1506.joint.downsampled.bam
+fastp_merge	KR0027	56.881462	9.250000	0.162619	9.248853	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/fastp_merge/KR0027/KR0027.joint.downsampled.bam
+fastp_merge	LO3503	49.390216	9.250000	0.187284	9.249607	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/fastp_merge/LO3503/LO3503.joint.downsampled.bam
+fastp_merge	NA5205	10.086912	9.250000	0.917030	9.250023	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/fastp_merge/NA5205/NA5205.joint.downsampled.bam
+fastp_merge	QE0870	10.186573	9.250000	0.908058	9.250041	/N/scratch/xta1/ZambiaElephants/qc/roh/joint_bam_downsample/five_samples_retry_20261203_225902/bams/fastp_merge/QE0870/QE0870.joint.downsampled.bam

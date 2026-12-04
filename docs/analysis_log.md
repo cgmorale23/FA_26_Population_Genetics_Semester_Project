@@ -676,6 +676,7 @@ The full-depth duplicate-removed BAMs are present on Quartz storage. Transfer to
 ### Date: 11/26/2026 — Public elephant dedup-BAM file uploaded to Slate!
 /N/project/ZambianElephants/public_roh/full_depth/deduplicated/pecnerova/
 
+
 ### Date: 12/03/2026 — LoxAfr4 reference uploaded
 
 Copied the LoxAfr4 reference FASTA and FASTA index to the shared Slate project space so the collaborator can run ANGSD analyses without accessing Quartz scratch storage.
@@ -684,15 +685,19 @@ Copied the LoxAfr4 reference FASTA and FASTA index to the shared Slate project s
 - Slate location: `/N/project/ZambianElephants/reference/LoxAfr4/`
 - Transfer verification: SHA-256 checksums passed for both files.
 
-
-### Date: 12/03/2026 — Joint BAM files uploaded to slate
+### Date: 12/03/2026 — Joint BAM files uploaded to Slate
 
 - Slate location: `/N/project/ZambianElephants/roh/joint_bams/20261130_111433`
-- Transfer verification: SHA-256 checksums passed for both files.
+- Transfer verification: all 44 BAM files and 44 index files passed SHA-256 verification.
 
-### Date: 12/04/2026 — Downsampled BAM files uploaded to slate
+### Date: 12/04/2026 — Downsampled BAM files
 
-I randomly picked 5 samples each from a representative region as a control by downsampling the public sample to match the sequencing depth of the Zambian elephant samples.
+Five public samples were downsampled to a target depth of 9.25×. The available record does not confirm that the downsampled BAMs and indexes were uploaded to Slate or checksum-verified.
 
-- Slate location: /N/project/ZambianElephants/roh/joint_bams/20261130_111433/downsampled/five_samples_retry_20261203_225902
-- Transfer verification: SHA-256 checksums passed for both files.
+### Date: 12/04/2026 — Joint-BAM ROH and downsample coverage results
+
+The full-depth joint hard-call ROH sensitivity analysis completed for the AdapterRemoval paired+collapsed and fastp_merge paired+merged branches (22 samples per branch: 14 public and 8 Zambia). The 20 branch-by-scenario runs and aggregation completed. Results and workflow scripts are archived under `results/roh/joint_bam_hardcall/20261203_090748/` and `scripts/joint_bam_roh/`.
+
+Five public samples were downsampled to a target of 9.25×. Achieved mean depth was 9.2485–9.2505×, and 1× breadth ranged from 94.53% to 95.05%. Per-sample TSVs and coverage scripts are archived under `results/roh/joint_bam_downsample/five_samples_retry_20261203_225902/` and `scripts/joint_bam_downsampling/`.
+
+Downsample ROH was still pending as of this update and is not included as a completed result.
