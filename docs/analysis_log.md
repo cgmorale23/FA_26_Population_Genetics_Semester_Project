@@ -683,3 +683,9 @@ Copied the LoxAfr4 reference FASTA and FASTA index to the shared Slate project s
 - Files: `LoxAfr4.fa`, `LoxAfr4.fa.fai`
 - Slate location: `/N/project/ZambianElephants/reference/LoxAfr4/`
 - Transfer verification: SHA-256 checksums passed for both files.
+
+
+### Date: 12/03/2026 — Joint BAM files uploaded to slate
+
+- Slate location: `/N/project/ZambianElephants/roh/joint_bams/20261130_111433`
+- Transfer verification: SHA-256 checksums passed for both files.
