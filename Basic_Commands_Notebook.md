@@ -22,6 +22,9 @@ You run it like this:
  ```
 ssh cgmorale@bigred200.uits.iu.edu
  ```
+ ```
+ssh cgmorale@quartz.uits.iu.edu
+ ```
 Password is my ordinary IU password and the characters are invisible as I type them.
 
 ### Request a Compute node
