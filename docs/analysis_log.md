@@ -701,3 +701,10 @@ The full-depth joint hard-call ROH sensitivity analysis completed for the Adapte
 Five public samples were downsampled to a target of 9.25×. Achieved mean depth was 9.2485–9.2505×, and 1× breadth ranged from 94.53% to 95.05%. Per-sample TSVs and coverage scripts are archived under `results/roh/joint_bam_downsample/five_samples_retry_20261203_225902/` and `scripts/joint_bam_downsampling/`.
 
 Downsample ROH was still pending as of this update and is not included as a completed result.
+
+### Date: 12/05/2026 — Downsampled joint-BAM ROH comparison completed
+
+Five selected public elephants were downsampled to a target mean depth of 9.25x and analyzed in the AdapterRemoval paired+collapsed and fastp_merge paired+merged branches. ROH was called from joint hard genotypes using the same baseline PLINK settings as the full-depth comparison. Across the five matched samples, mean FROH was 0.338183% downsampled versus 0.353727% full-depth for AdapterRemoval (mean change -0.015544 percentage points), and 0.395665% versus 0.413178% for fastp_merge (mean change -0.017513 percentage points). These values describe the selected five-sample subset, not all public elephants.
+
+- Results: 
+- Workflow scripts: 
