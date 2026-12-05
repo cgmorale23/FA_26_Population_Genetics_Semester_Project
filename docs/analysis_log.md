@@ -706,5 +706,71 @@ Downsample ROH was still pending as of this update and is not included as a comp
 
 Five selected public elephants were downsampled to a target mean depth of 9.25x and analyzed in the AdapterRemoval paired+collapsed and fastp_merge paired+merged branches. ROH was called from joint hard genotypes using the same baseline PLINK settings as the full-depth comparison. Across the five matched samples, mean FROH was 0.338183% downsampled versus 0.353727% full-depth for AdapterRemoval (mean change -0.015544 percentage points), and 0.395665% versus 0.413178% for fastp_merge (mean change -0.017513 percentage points). These values describe the selected five-sample subset, not all public elephants.
 
-- Results: 
-- Workflow scripts: 
+
+### Date 12/05/2026 -- ROH related results summary
+Number of Segments/Kb/FROH%
+**GL-informed + full-depth + 14 public elephants**
+### | Sample | AdapterRemoval | fastp_merge |
+|---|---:|---:|
+| DS1506 | 1 / 1,483.05 / 0.055677 | 4 / 4,622.79 / 0.173549 |
+| DS1507 | 2 / 2,707.34 / 0.101639 | 0 / 0 / 0 |
+| KR0027 | 66 / 92,986.10 / 3.490881 | 66 / 98,756.70 / 3.707521 |
+| KR0068 | 110 / 191,411.00 / 7.185945 | 113 / 214,774.00 / 8.063038 |
+| KR0116 | 120 / 197,512.00 / 7.414989 | 122 / 221,938.00 / 8.331989 |
+| KR0138 | 62 / 96,553.60 / 3.624812 | 68 / 111,719.00 / 4.194151 |
+| LO3503 | 9 / 11,689.90 / 0.438862 | 11 / 16,016.30 / 0.601283 |
+| LO3505 | 3 / 3,840.17 / 0.144168 | 11 / 14,402.20 / 0.540687 |
+| NA5205 | 54 / 74,218.70 / 2.786316 | 67 / 95,982.70 / 3.603379 |
+| NA5206 | 30 / 39,804.90 / 1.494354 | 53 / 68,300.90 / 2.564150 |
+| NA5207 | 145 / 218,413.00 / 8.199653 | 148 / 241,361.00 / 9.061166 |
+| NA5208 | 57 / 72,671.90 / 2.728246 | 69 / 96,489.70 / 3.622413 |
+| QE0870 | 13 / 17,519.60 / 0.657720 | 12 / 18,470.10 / 0.693404 |
+| QE2798 | 13 / 16,334.20 / 0.613218 | 17 / 23,544.80 / 0.883918 |
+
+
+**GL-informed + full-depth + 8 Zambian elephants**
+| Sample | AdapterRemoval：片段数 / ROH kb / FROH% | fastp_merge：片段数 / ROH kb / FROH% |
+|---|---:|---:|
+| Zambia01 | 17 / 20,804.10 / 0.781027 | 24 / 29,904.60 / 1.122677 |
+| Zambia02 | 21 / 26,140.50 / 0.981366 | 22 / 29,956.10 / 1.124611 |
+| Zambia03 | 24 / 32,958.20 / 1.237316 | 44 / 56,533.20 / 2.122367 |
+| Zambia04 | 33 / 43,904.60 / 1.648265 | 38 / 53,479.60 / 2.007729 |
+| Zambia05 | 23 / 30,791.70 / 1.155981 | 31 / 41,649.40 / 1.563600 |
+| Zambia06 | 19 / 21,563.10 / 0.809521 | 22 / 26,488.10 / 0.994415 |
+| Zambia07 | 25 / 32,649.50 / 1.225726 | 27 / 36,034.70 / 1.352813 |
+| Zambia08 | 14 / 17,873.60 / 0.671010 | 27 / 33,757.10 / 1.267308 |
+
+**Joint-call + downsample + 5 arbitrarily selected public elephants**
+| Branch | Sample | Downsample：Segment / kb / FROH% | Full depth：Segment / kb / FROH% |
+|---|---|---:|---:|
+| AdapterRemoval | DS1506 | 0 / 0 / 0 | 0 / 0 / 0 |
+| AdapterRemoval | KR0027 | 10 / 12,872.60 / 0.483263 | 9 / 12,930.80 / 0.485448 |
+| AdapterRemoval | LO3503 | 0 / 0 / 0 | 0 / 0 / 0 |
+| AdapterRemoval | NA5205 | 19 / 23,390.30 / 0.878118 | 20 / 25,586.20 / 0.960556 |
+| AdapterRemoval | QE0870 | 6 / 8,777.79 / 0.329535 | 6 / 8,593.91 / 0.322632 |
+| fastp_merge | DS1506 | 0 / 0 / 0 | 0 / 0 / 0 |
+| fastp_merge | KR0027 | 11 / 14,863.30 / 0.557997 | 12 / 17,259.20 / 0.647944 |
+| fastp_merge | LO3503 | 0 / 0 / 0 | 0 / 0 / 0 |
+| fastp_merge | NA5205 | 20 / 26,921.50 / 1.010686 | 22 / 28,908.10 / 1.085267 |
+| fastp_merge | QE0870 | 9 / 10,911.60 / 0.409643 | 7 / 8,861.58 / 0.332681 |
+
+
+
+
+**GL-informed full-depth ROH results for public samples comparing Pecnerova's
+| Sample | Location | Pečnerová FROH% | Our AdapterRemoval FROH% | Δ pp | Our fastp_merge FROH% | Δ pp |
+|---|---|---:|---:|---:|---:|---:|
+| DS1506 | Dzanga Sangha | 2.717 | 0.056 | -2.661 | 0.174 | -2.543 |
+| DS1507 | Dzanga Sangha | 2.648 | 0.102 | -2.547 | 0.000 | -2.648 |
+| KR0027 | Kruger | 12.107 | 3.491 | -8.616 | 3.708 | -8.400 |
+| KR0068 | Kruger | 17.491 | 7.186 | -10.305 | 8.063 | -9.428 |
+| KR0116 | Kruger | 18.006 | 7.415 | -10.591 | 8.332 | -9.674 |
+| KR0138 | Kruger | 14.057 | 3.625 | -10.433 | 4.194 | -9.863 |
+| LO3503 | Lope | 2.702 | 0.439 | -2.263 | 0.601 | -2.101 |
+| LO3505 | Lope | 3.517 | 0.144 | -3.373 | 0.541 | -2.976 |
+| NA5205 | Namib Desert | 18.467 | 2.786 | -15.681 | 3.603 | -14.864 |
+| NA5206 | Namib Desert | 16.127 | 1.494 | -14.633 | 2.564 | -13.563 |
+| NA5207 | Namib Desert | 26.919 | 8.200 | -18.719 | 9.061 | -17.858 |
+| NA5208 | Namib Desert | 15.331 | 2.728 | -12.603 | 3.622 | -11.708 |
+| QE0870 | QENP Mweya | 6.537 | 0.658 | -5.880 | 0.693 | -5.844 |
+| QE2798 | QENP Ishasha | 7.249 | 0.613 | -6.636 | 0.884 | -6.365 |
