@@ -774,3 +774,9 @@ Number of Segments/Kb/FROH%
 | NA5208 | Namib Desert | 15.331 | 2.728 | -12.603 | 3.622 | -11.708 |
 | QE0870 | QENP Mweya | 6.537 | 0.658 | -5.880 | 0.693 | -5.844 |
 | QE2798 | QENP Ishasha | 7.249 | 0.613 | -6.636 | 0.884 | -6.365 |
+
+### Date: 12/05/2026 — Joint full-depth GL-informed ROH sensitivity
+
+A 20-report PLINK sensitivity analysis was completed on full-depth joint ANGSD/Beagle genotype calls, with 10 one-factor-at-a-time settings for each branch. Baseline mean FROH across 22 samples was 2.156668% for AdapterRemoval and 2.618008% for fastp_merge.
+
+Across the tested settings, mean FROH ranged from 0.281760% to 8.365035% for AdapterRemoval and from 0.536321% to 9.128957% for fastp_merge. Minimum ROH length and tolerated window heterozygosity had the strongest effects. Minimum-SNP and missing-window thresholds did not change the summaries in this dataset. Pečnerová's original initial-QC `-sites` mask was not applied.
