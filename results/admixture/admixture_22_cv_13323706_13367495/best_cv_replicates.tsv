@@ -1,0 +1,13 @@
+branch	K	best_replicate	best_CV	slurm_job_id	array_task_id
+adapterremoval	1	4	0.66937	13367495	3
+adapterremoval	2	2	0.61693	13323706	1
+adapterremoval	3	10	0.75920	13323706	19
+adapterremoval	4	9	0.92999	13323706	28
+adapterremoval	5	5	1.14516	13323706	34
+adapterremoval	6	6	1.40753	13323706	45
+fastp_merge	1	7	0.66812	13367495	16
+fastp_merge	2	3	0.61253	13323706	52
+fastp_merge	3	8	0.75072	13323706	67
+fastp_merge	4	5	0.92830	13323706	74
+fastp_merge	5	7	1.18181	13323706	86
+fastp_merge	6	4	1.40723	13323706	93
