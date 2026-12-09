@@ -1,0 +1,6 @@
+metric	value
+sites_with_0_missing_samples 8664078
+sites_with_1_missing_samples 7792624
+sites_with_2_missing_samples 3501663
+maximum_missing_samples_at_any_site 2
+total_sites 19958365

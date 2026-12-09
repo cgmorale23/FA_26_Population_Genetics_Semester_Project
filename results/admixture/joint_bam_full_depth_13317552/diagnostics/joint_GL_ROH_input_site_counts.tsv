@@ -1,0 +1,3 @@
+branch	final_TPED_sites	MAF_filter	missingness_filter
+adapterremoval	23077733	MAF >= 0.05	missingness <= 0.05
+fastp_merge	22744269	MAF >= 0.05	missingness <= 0.05
