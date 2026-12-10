@@ -91,6 +91,22 @@ out_prefix="$RUN/plink/${branch}.branch_specific.ldpruned"
   --extract "$RUN/plink/${branch}.branch_specific.ld.prune.in" --make-bed --out "$out_prefix"
 [[ $(wc -l < "$out_prefix.fam") -eq 22 ]] || { echo "Expected 22 final samples" >&2; exit 2; }
 pruned_n=$(wc -l < "$out_prefix.bim")
+
+# Historical CV jobs read this prefix. Link it to the branch-specific
+# joint-BAM hard-call PLINK input, and reject any conflicting existing file.
+cv_prefix="$RUN/plink/${branch}.ldpruned.uniqueid"
+for ext in bed bim fam; do
+  source_file="$out_prefix.$ext"
+  link="$cv_prefix.$ext"
+  if [[ -e "$link" || -L "$link" ]]; then
+    [[ -L "$link" && "$(readlink -f "$link")" == "$(readlink -f "$source_file")" ]] || {
+      echo "Conflicting ADMIXTURE input: $link" >&2
+      exit 2
+    }
+  else
+    ln -s "$(basename "$source_file")" "$link"
+  fi
+done
 "$PLINK" --bfile "$out_prefix" --chr-set 27 --memory 40000 --pca 10 \
   --out "$RUN/plink/${branch}.branch_specific.ldpruned.pca"
 printf '%s\tbranch_specific\t%s\t%s\t22\n' "$branch" "$raw_n" "$pruned_n" \
