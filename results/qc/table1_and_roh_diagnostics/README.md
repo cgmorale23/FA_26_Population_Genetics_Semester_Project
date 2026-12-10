@@ -29,3 +29,18 @@ joint-BAM ADMIXTURE analysis.
 
 The original command or script that combined the depth and callability
 columns into `sample_qc_table1.tsv` has not been located.
+
+## Updated joint-BAM Table 1 candidate
+
+`sample_qc_table1_joint_hardcall.tsv` uses the AdapterRemoval joint-BAM
+hard-call QC set of 21,264,603 biallelic SNPs, before LD pruning. PLINK
+`--missing` was run in Slurm job 13431936; its `.imiss` and PLINK `.log`
+are archived alongside the table. The Slurm job itself exited with an
+error in the subsequent table-formatting step, which was corrected and
+run separately using the completed `.imiss` output.
+
+The mean-depth column was retained from the earlier table because it
+already describes AdapterRemoval joint-BAM autosomal depth. The earlier
+19,958,365-site paired-only table remains archived as `sample_qc_table1.tsv`.
+The two call rates have different input SNP sets and should not be
+interpreted as a controlled comparison of BAM processing.
