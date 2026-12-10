@@ -4,4 +4,4 @@ Five public elephants (DS1506, KR0027, LO3503, NA5205, QE0870) were downsampled 
 
 The table compares downsampled and full-depth calls for the same five public samples within each branch. Mean FROH among these five samples was 0.338183% downsampled versus 0.353727% full-depth for AdapterRemoval (mean change -0.015544 percentage points), and 0.395665% versus 0.413178% for fastp_merge (mean change -0.017513 percentage points). These are selected-sample comparisons, not cohort-wide estimates.
 
-The comparison table and PLINK reports are under . Reproduction scripts are under . BAM and BCF files are not stored in GitHub.
+The comparison table and PLINK reports are under `results/roh/joint_bam_downsampled_roh/20261204_115050/`. Reproduction scripts are under `scripts/joint_bam_downsampled_roh/`. BAM and BCF files are not stored in GitHub.

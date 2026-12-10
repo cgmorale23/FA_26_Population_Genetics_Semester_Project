@@ -6,4 +6,4 @@ Baseline PLINK parameters were minimum ROH length 1,000 kb, minimum 100 SNPs, de
 
 Baseline mean FROH: AdapterRemoval public 0.6113%, Zambia 0.2468%; fastp_merge public 0.7974%, Zambia 0.2883%. Minimum length and tolerated window heterozygosity had large effects; changing the minimum SNP count from 50 to 150 did not change the summaries.
 
-Five public samples (DS1506, KR0027, LO3503, NA5205, QE0870) were downsampled per branch to 9.25x. Achieved mean depth was 9.2485–9.2505x; 1x breadth was 94.53–95.05%. Downsample ROH calling was still pending when these tables were prepared. BAM/BCF files are not stored in GitHub.
+Five public samples (DS1506, KR0027, LO3503, NA5205, QE0870) were downsampled per branch to 9.25x. Achieved mean depth was 9.2485–9.2505x; 1x breadth was 94.53–95.05%. The downsampled joint-BAM ROH comparison is complete; see `results/roh/joint_bam_downsampled_roh/20261204_115050/`. BAM/BCF files are not stored in GitHub.
