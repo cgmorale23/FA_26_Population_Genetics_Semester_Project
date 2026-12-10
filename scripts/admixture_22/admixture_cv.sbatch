@@ -14,7 +14,8 @@
 set -euo pipefail
 
 ROOT="${ROOT:-/N/scratch/xta1/ZambiaElephants}"
-INPUT_RUN="${INPUT_RUN:-$ROOT/qc/popgen/admixture_22/20261127_220121_13255737}"
+INPUT_RUN="${INPUT_RUN:?Set INPUT_RUN to the completed joint-BAM hard-call branch-specific run}"
+[[ -s "$INPUT_RUN/source_full_depth_joint_call_run.txt" ]] || { echo "Missing joint-BAM hard-call provenance" >&2; exit 2; }
 OUT_RUN="${OUT_RUN:-$ROOT/qc/popgen/admixture_22/admixture_cv_${SLURM_ARRAY_JOB_ID}}"
 
 module purge
